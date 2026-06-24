@@ -1,0 +1,8 @@
+[build]
+  base    = "artifacts/fashion-store"
+  command = "cd ../.. && pnpm install --no-frozen-lockfile && pnpm --filter @workspace/fashion-store run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  PNPM_VERSION = "9"

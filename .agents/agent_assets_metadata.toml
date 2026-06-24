@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "uyhjFTk1YJylKHP9MY7Pt"
+uri = "file://artifacts/fashion-store/public/images/hero.png"
+type = "image"
+title = "Dark avant-garde hero fashion"
+
+[[generated]]
+id = "7-mZWfB9BeSFgZRy1-zl8"
+uri = "file://artifacts/fashion-store/public/images/product-1.png"
+type = "image"
+title = "Editorial product jacket"
+
+[[generated]]
+id = "M9uzWwM2bpCsz4cg6vhFx"
+uri = "file://artifacts/fashion-store/public/images/product-2.png"
+type = "image"
+title = "Editorial product dress"
+
+[[generated]]
+id = "0qp5nY5NTLyj6eCop5tLQ"
+uri = "file://artifacts/fashion-store/public/images/product-3.png"
+type = "image"
+title = "Editorial product boots"
+
+[[generated]]
+id = "b1ZdOiizFMeBBasSxtXfI"
+uri = "file://artifacts/fashion-store/public/images/collection-1.png"
+type = "image"
+title = "Collection lookbook visual"
