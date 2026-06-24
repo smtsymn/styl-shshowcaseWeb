@@ -1,8 +1,10 @@
 [build]
-  base    = "artifacts/fashion-store"
-  command = "cd ../.. && pnpm install --no-frozen-lockfile && pnpm --filter @workspace/fashion-store run build"
-  publish = "dist"
+  base    = "."
+  command = "pnpm install --no-frozen-lockfile && pnpm --filter @workspace/fashion-store run build"
+  publish = "artifacts/fashion-store/dist"
 
 [build.environment]
-  NODE_VERSION = "20"
-  PNPM_VERSION = "9"
+  NODE_VERSION    = "20"
+  PNPM_VERSION    = "9"
+  NPM_FLAGS       = "--no-frozen-lockfile"
+  PNPM_FLAGS      = "--no-frozen-lockfile"
